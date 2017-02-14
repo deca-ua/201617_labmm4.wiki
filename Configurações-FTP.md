@@ -13,5 +13,5 @@
 ## PhpStorm:
 Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Configuration)
 * Clicar em ADD (+) -> Nome do FTP -> e Coloque as suas credenciais pessoais.
-* Deverá ainda ir ao separador mappings e colocar em local path a sua pasta local de trabalho de forma a que corresponda à pasta do servidor.
+* Deverá ainda ir ao separador mappings e colocar em local path (trabalho/web) a sua pasta local de trabalho de forma a que corresponda à pasta do servidor.
 * Em Deployment e web path deverá colocar "/"
