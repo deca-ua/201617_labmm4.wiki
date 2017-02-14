@@ -4,5 +4,6 @@ Welcome to the 201617_labmm4 wiki!
 
 # Index
 
-[Configurações Git](https://github.com/deca-ua/201617_labmm4/wiki/Configuração-GitHub-no-PhpStorm)
-[Configurações FTP](https://github.com/deca-ua/201617_labmm4/wiki/Configurações-FTP)
+* [Configurações Git](https://github.com/deca-ua/201617_labmm4/wiki/Configuração-GitHub-no-PhpStorm)
+
+* [Configurações FTP](https://github.com/deca-ua/201617_labmm4/wiki/Configurações-FTP)
