@@ -10,7 +10,7 @@ Para utilizar o GitHub vai ser necessário garantir que tem o Git instalado no s
 ## Configuração inicial no PhpStorm
 Abrir o PhpStorm
 Se tiver um projeto aberto deve ser fechado para voltar à janela inicial de criação de um novo projeto.
-Nas opções de novo projeto escolha a opção `"Check out from Version Control"->"GitHub"`
+Nas opções de novo projeto escolha a opção "Check out from Version Control"->"GitHub"
 Configurar o acesso ao GitHub de acordo com as instruções. 
 * Deve escolher a opção de autenticação por "password" e criar uma conta no GitHub
 * Na janela de "Clone Repository" introduza o URL https://github.com/deca-ua/201617_labmm4
@@ -22,5 +22,5 @@ Configurar o acesso ao GitHub de acordo com as instruções.
 * Na pasta "trabalho" vai encontrar uma pasta "web" que deve conter todos os ficheiros onde vai trabalhar e irá enviar para o servidor Web da UC
 
 ## Se está na primeira aula prática da UC
-* Abra o pdf que se encontra na pasta "originais/p_01_git_ftp
+* Abra o pdf que se encontra na pasta "originais/p_01_git_ftp"
 * Siga as instruções do primeiro exercício prático da UC
