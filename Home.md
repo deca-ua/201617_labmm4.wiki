@@ -7,3 +7,5 @@ Welcome to the 201617_labmm4 wiki!
 * [Configurações Git](https://github.com/deca-ua/201617_labmm4/wiki/Configuração-GitHub-no-PhpStorm)
 
 * [Configurações FTP](https://github.com/deca-ua/201617_labmm4/wiki/Configurações-FTP)
+
+* [Dicas para o desenho lógico e físico](https://github.com/deca-ua/201617_labmm4/wiki/Dicas-para-o-desenho-dos-modelos-lógico-e-f%C3%ADsico)
