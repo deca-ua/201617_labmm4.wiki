@@ -12,6 +12,15 @@ http://www.sqlstyle.guide/
 * singular
 * quando é composto por mais de uma palavra utilizar underscore para separar as palavras (exemplo data_nascimento). também é comum a utilização de camelCaps (exemplo dataNascimento)
 * evitar definir o nome do atributo igual ao nome da tabela
+
+## Chaves
+* a chave primária nunca pode ser nula
+
+* as chaves estrangeiras devem ser do mesmo tipo de dados da chave primária
+
+* uma chave estrangeira não deve ser AI
+	
+* numa relação do tipo 1-N a chave estrangeira é criada no lado do N
 	
 ### Chave primária
 * evitar a primária ter apenas id como nome
@@ -21,15 +30,6 @@ http://www.sqlstyle.guide/
 * referi o nome da tabela com a chave primária
 * especificar por exemplo a chave estrangeira como ref_nome_tabela_chave_primaria
 	
-## Chaves
-* a chave primária nunca pode ser nula
-
-* as chaves estrangeiras devem ser do mesmo tipo de dados da chave primária
-
-* uma chave estrangeira não deve ser AI
-	
-* numa relação do tipo 1-N a chave estrangeira é criada no lado do N
-
 ## Relações
 * só em casos muito, muito, muito exepcionais é que existem tabelas isoladas, ou seja, sem relações com outras tabelas
 
