@@ -21,7 +21,7 @@ http://www.sqlstyle.guide/
 * referi o nome da tabela com a chave primária
 * especificar por exemplo a chave estrangeira como ref_nome_tabela_chave_primaria
 	
-## CHAVES
+## Chaves
 * a chave primária nunca pode ser nula
 
 * as chaves estrangeiras devem ser do mesmo tipo de dados da chave primária
@@ -30,12 +30,12 @@ http://www.sqlstyle.guide/
 	
 * numa relação do tipo 1-N a chave estrangeira é criada no lado do N
 
-## RELAÇÕES
+## Relações
 * só em casos muito, muito, muito exepcionais é que existem tabelas isoladas, ou seja, sem relações com outras tabelas
 
 * uma relação N-M existe apenas no modelo lógico. No modelo físico esta relação dá origem a uma nova tabela
 	
-## IDENTIFYING
+## Identifying
 * a linha da relação é representada a cheio
 
 * a chave estrangeira é chave primária
