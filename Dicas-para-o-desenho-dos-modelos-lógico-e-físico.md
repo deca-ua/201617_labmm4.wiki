@@ -4,7 +4,7 @@ http://www.sqlstyle.guide/
 ## Nomenclatura
 ### Nome de tabelas
 * sugestivo da informação a ser armazenada
-* Plural
+* plural
 * smallcaps (minúsculo)
 	
 ### Nome dos atributos
@@ -35,7 +35,7 @@ http://www.sqlstyle.guide/
 
 * uma relação N-M existe apenas no modelo lógico. No modelo físico esta relação dá origem a uma nova tabela
 	
-## identifying
+## IDENTIFYING
 * a linha da relação é representada a cheio
 
 * a chave estrangeira é chave primária
